@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap link Css  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- Css Link  -->
+    <link rel="stylesheet" href="e-commerce/assets/css/style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Animation CSS -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+     <style>
+
+/* ===== Banner ===== */
+.arrival-banner{
+    background: linear-gradient(135deg,#ff83c1,#f8df8c);
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.arrival-banner h1{
+    font-weight: 700;
+}
+
+/* ===== Category Circle ===== */
+.category img{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #d63384;
+    transition: 0.3s;
+}
+
+.category img:hover{
+    transform: scale(1.1);
+    border-color:#f8df8c;
+}
+
+.category p{
+    margin-top: 10px;
+    font-weight: 700;
+}
+/* ===== Product Card ===== */
+.product-card{
+    transition: 0.3s;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.price{
+    color: #d63384;
+    font-weight: bold;
+}
+
+</style>
+   </head>
+<body>
+      <!-- Whatapp Link  -->
+     <a href="https://wa.me/+92312609789" target="_blank"></a>
+     <a href="https://wa.me/+92312609789" target="_blank">
+      <img src="e-commerce/assets/image/product/whatsapp (1).png" alt="Whatapp icon" id="whatsapp" />
+    </a>
+       <!--Top Header Start  --> 
+      <nav class="navbar navbar-expand-lg bg-danger-subtle">
+  <div class="container-fluid">
+    <div class="search-box">
+  <input type="text" placeholder="Search toys...">
+  <i class="fa fa-search"></i>
+</div>
+    <div class="link fw-bold">
+    <a href="about.html">About Us</a>
+    <a href="feedback.html">Feedback</a>
+     <a href="compare.html">Compare</a>
+    </div>
+  </div>
+</nav>
+          <!--Top Header End  -->  
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-info-subtle">
+      <div class="container">
+        <a class="navbar-brand col-md-2" href="index.html">
+          <img
+            src="e-commerce/assets/image/toyo toys logo 2.png"
+            alt="Website Logo"
+            height="80px"
+            width="150px"
+          />
+        </a>
+        <button
+          class="navbar-toggler bg-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav me-auto mb-2 mb-lg-0 col-md-11 justify-content-around"
+          >
+            <li class="nav-item">
+              <a
+                class="nav-link active text-dark fw-bold"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="new arrival.html">New Arrivals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="Boys.html">Boys</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="Girls.html">Girls</a>
+            </li><li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="baby.html">Baby</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="education and learning.html">Education And Learning</a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="contact.html">Contact</a>
+            </li>
+             <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-black fw-bold" href="brand.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Brand
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="lego.html">LEGO</a></li>
+             <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="mettle.html">Mettle</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="barbie.html">Barbie</a></li>
+             <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">VTech</a></li>
+          </ul>
+        </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle text-dark fw-bold"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+               Shop By Age
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="0-1 year toys.html">0-1 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="1-3 year toys.html">1-3 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="3-6 year toys.html">3-6 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="6-12 year toys.html">6-12 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="Big Kids(12+Age).html">Big Kids(12+Age)</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <img
+            src="e-commerce/assets/image/user.png"
+            alt="User Icon"
+            height="30"
+            width="auto"
+          />
+          &nbsp;&nbsp;&nbsp;
+          <img
+            src="e-commerce/assets/image/shopping-cart.png"
+            alt="Cart Icon"
+            height="30"
+            width="auto"
+            
+          />
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+<!-- ===== Banner Section Start===== -->
+<section class="arrival-banner">
+    <div class="container" data-aos="zoom-in">
+        <h1>New Arrivals</h1>
+        <p class="lead">Latest Toys Just Landed – Fresh Arrivals at toyo toys 🎀</p>
+        <p class="lead">Discover the newest toys in Pakistan before anyone else! Our New Arrivals collectio...</p>
+        <button class="btn btn-light mt-3 px-4">Shop Now</button>
+    </div>
+</section>
+      <!-- ===== Banner Section End===== -->
+
+<!-- ===== Categories Section Start===== -->
+<section class="py-5">
+<div class="container" data-aos="fade-up">
+<div class="row text-center justify-content-center g-4">
+
+<div class="col-4 col-md-2 category">
+    <img src="e-commerce/assets/image/product/catagories.webp" alt="">
+    <p>Baby Toys</p>
+</div>
+
+<div class="col-4 col-md-2 category">
+   <img src="e-commerce/assets/image/product/catagories.avif" alt="">
+    <p>Toys For Boys</p>
+</div>
+
+<div class="col-4 col-md-2 category">
+    <img src="e-commerce/assets/image/product/girls toys.jpg" alt="">
+    <p>Toys For Girls</p>
+</div>
+
+<div class="col-4 col-md-2 category">
+    <img src="e-commerce/assets/image/product/baby card5.jpg" alt="">
+    <p>Educational Toys</p>
+</div>
+
+<div class="col-4 col-md-2 category">
+    <img src="e-commerce/assets/image/product/baby card8.jpg" alt="">
+    <p>Activity Toys</p>
+</div>
+<div class="col-4 col-md-2 category">
+    <img src="e-commerce/assets/image/product/new arrival9.jpg" alt="">
+    <p>New Arrivals</p>
+</div>
+
+</div>
+</div>
+</section>
+        <!-- ===== Categories Section End===== -->
+<!-- ===== Product Cards Section Start ===== -->
+<section class="pb-5">
+<div class="container">
+<h2 class="text-center mb-4 fw-bold"data-aos="flip-left">Featured Products</h2>
+<div class="row g-4 mt-4">
+       <!-- Product Card 1  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page9.html">
+<img src="e-commerce/assets/image/product/new arrival.avif" alt="" class="card-img-top" data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Spingebob Cartoon Soft Toy 28cm</h5>
+<p class="price">Rs. 1,499</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+    <!-- Product Card 1  -->
+     <!-- Product Card 2  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page10.html">
+<img src="e-commerce/assets/image/product/new arrival17.jpg" alt="" class="card-img-top" data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">69 Holes Bazooka Bubble Machine Gun</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+       <!-- Product Card 2  -->
+        <!-- Product Card 3  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page11.html">
+<img src="e-commerce/assets/image/product/new arrival18.jpg" alt="" class="card-img-top" data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+  <h5 class="card-title">Wings Themed Money Bank ATM Machine</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+      <!-- Product Card 3  -->
+       <!-- Product Card 4  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page12.html">
+<img src="e-commerce/assets/image/product/new arrivals19.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Kids Cozy Playhouse Tent</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+      <!-- Product Card 4  -->
+       <!-- Product Card 5  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page13.html">
+<img src="e-commerce/assets/image/product/new arrival32.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Silicon Duck Night Light Warm Lamp</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+           <!-- Product Card 5  -->
+            <!-- Product Card 6  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page14.html">
+<img src="e-commerce/assets/image/product/new arrival33.jpg" alt="" class="card-img-top" data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Double Barrel Soft Bullet Blaster Shotgun</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+         <!-- Product Card 6  -->
+          <!-- Product Card 7  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page15.html">
+<img src="e-commerce/assets/image/product/new arrival34.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">6 Pcs Mini Harry Potter Figure</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+     <!-- Product Card 7  -->
+      <!-- Product Card 8  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page16.html">
+<img src="e-commerce/assets/image/product/new arrival35.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Indoor And Outdoor Golf Kit Play Set</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Product Card 8  -->
+        <!-- Product Card 9  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page17.html">
+<img src="e-commerce/assets/image/product/baby card.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">2-in-1 Double Sided Drawing Board</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+          <!-- Product Card 9  -->
+           <!-- Product Card 10  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page18.html">
+<img src="e-commerce/assets/image/product/new arrival31.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Hello Kitty Shape Bluetooth Speaker</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+       <!-- Product Card 10  -->
+        <!-- Product Card 11  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page19.html">
+<img src="e-commerce/assets/image/product/new arrival30.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Princess Dream House Building Blocks</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+       <!-- Product Card 11  -->
+        <!-- Product Card 12  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page20.html">
+<img src="e-commerce/assets/image/product/new arrival28.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Montessori Busy Board Game with Lights</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+             <!-- Product Card 12  -->
+              <!-- Product Card 13  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page21.html">
+<img src="e-commerce/assets/image/product/new arrival27.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Pink DIY Beauty Storage Box</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+             <!-- Product Card 13  -->
+              <!-- Product Card 14  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page22.html">
+<img src="e-commerce/assets/image/product/new arrival26.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">1:16 Construction Engineering City Truck</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+          <!-- Product Card 14  -->
+           <!-- Product Card 15  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page23.html">
+<img src="e-commerce/assets/image/product/new arrival25.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">2Pcs Rechargeable Kids Video Walkie Talkie</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+         <!-- Product Card 15  -->
+          <!-- Product Card 16  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+  <a href="new arrival detail page23.html">
+<img src="e-commerce/assets/image/product/new arrival14.jpg" alt="" class="card-img-top"data-aos="flip-left">
+</a>
+<div class="card-body text-center">
+<h5 class="card-title">Winnie the Pooh Stuff Toy</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+        <!-- Product Card 16  -->
+         <!-- Product Card 17  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+<img src="e-commerce/assets/image/product/new arrival23.jpg" alt="" class="card-img-top"data-aos="flip-left">
+<div class="card-body text-center">
+<h5 class="card-title">7 inch Naruto Action Figure</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+        <!-- Product Card 17 -->
+         <!-- Product Card 18  -->
+
+<div class="col-md-3">
+<div class="card product-card position-relative">
+<img src="e-commerce/assets/image/product/new arrival21.jpg" alt="" class="card-img-top"data-aos="flip-left">
+<div class="card-body text-center">
+<h5 class="card-title">38pcs Mock Kitchen Making Cake Playset</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+          <!-- Product Card 18  -->
+           <!-- Product Card 19  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+<img src="e-commerce/assets/image/product/new arrival22.jpg" alt="" class="card-img-top"data-aos="flip-left">
+<div class="card-body text-center">
+<h5 class="card-title">Remote Control Formula 1 Car With Smoke Effect</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+         <!-- Product Card 19  -->
+          <!-- Product Card 20  -->
+<div class="col-md-3">
+<div class="card product-card position-relative">
+<img src="e-commerce/assets/image/product/new arrival24.jpg" alt="" class="card-img-top"data-aos="flip-left">
+<div class="card-body text-center">
+<h5 class="card-title">Automatic Shark Shape Water Bubble Gun</h5>
+<p class="price">Rs. 2,199</p>
+<button class="btn btn-primary w-100">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Product Card 20  -->
+</div>
+</div>
+</section>
+ <!-- Product Cards Section End  -->
+<!-- Footer Start  -->
+<footer class="bg-info bg-danger-subtle pt-5 pb-3 mt-5" data-aos="fade-up">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Logo / About -->
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold text-danger">Toyo Toys 💖</h4>
+        <p class="text-muted">
+          Bringing smiles to little faces 😊 <br>
+          Safe, fun & educational toys for every age.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-danger">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Home</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">About</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Feedback</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-danger">Subscribe 💌</h5>
+        <p class="text-muted">Get updates about new arrivals!</p>
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Enter your email">
+          <button class="btn btn-danger">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-primary">
+
+    <div class="text-center">
+      <p class="mb-0 text-dark">
+        © 2026 Toyo Toys | Designed with 💗 in Pakistan
+      </p>
+    </div>
+
+  </div>
+</footer>
+     <!-- Footer End  -->
+<!-- Bootstrap link JS -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+     <!-- AOS Animation JS -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+  AOS.init();
+</script>
+</body>
+</html>

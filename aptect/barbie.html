@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbie Brand Premium</title>
+ <!-- Bootstrap link Css  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- Css Link  -->
+    <link rel="stylesheet" href="e-commerce/assets/css/style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Animation CSS -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+:root{
+  --barbie-pink:#ff2e93;
+  --light-pink:#ffe6f2;
+}
+
+body{
+  background: var(--light-pink);
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar{
+  background: var(--barbie-pink);
+}
+
+.hero{
+  background: linear-gradient(135deg,#ff2e93,#ff85c1);
+  color:white;
+  padding:80px 0;
+  border-bottom-left-radius:80px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+}
+
+.about-section{
+  background:white;
+  border-radius:40px;
+  padding:60px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Premium Glass Card */
+.brand-card{
+  border-radius:25px;
+  overflow:hidden;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.2);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  transition:0.4s;
+}
+
+.brand-card:hover{
+  transform: translateY(-10px) scale(1.03);
+}
+
+.brand-card img{
+  height:350px;
+  object-fit:cover;
+}
+
+.btn-barbie{
+  background:var(--barbie-pink);
+  color:white;
+  border-radius:30px;
+  padding:8px 25px;
+  transition:0.3s;
+}
+
+.btn-barbie:hover{
+  background:#e60073;
+  color:white;
+}
+
+.price{
+  font-weight:bold;
+  color: var(--barbie-pink);
+  font-size:1.1rem;
+}
+.footer{
+    background-color: pink;
+}
+</style>
+</head>
+
+<body>
+<!-- Whatapp Link Start -->
+    <a href="https://wa.me/+92312609789" target="_blank"></a>
+     <a href="https://wa.me/+92312609789" target="_blank">
+      <img src="e-commerce/assets/image/product/whatsapp (1).png" alt="Whatapp icon" id="whatsapp" />
+    </a>
+
+      <!-- Whatapp Link End -->
+       <!--Top Header Start  --> 
+      <nav class="navbar navbar-expand-lg bg-danger-subtle">
+  <div class="container-fluid">
+    <div class="search-box">
+  <input type="text" placeholder="Search toys...">
+  <i class="fa fa-search"></i>
+</div>
+    <div class="link fw-bold">
+    <a href="about.html">About Us</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="compare.html">Compare</a>
+    </div>
+  </div>
+</nav>
+          <!--Top Header End  -->  
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-info-subtle">
+      <div class="container">
+        <a class="navbar-brand col-md-2" href="index.html">
+          <img
+            src="e-commerce/assets/image/toyo toys logo 2.png"
+            alt="Website Logo"
+            height="80px"
+            width="150px"
+          />
+        </a>
+        <button
+          class="navbar-toggler bg-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav me-auto mb-2 mb-lg-0 col-md-11 justify-content-around"
+          >
+            <li class="nav-item">
+              <a
+                class="nav-link active text-dark fw-bold"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="new arrival.html">New Arrivals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="Boys.html">Boys</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="Girls.html">Girls</a>
+            </li><li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="baby.html">Baby</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="education and learning.html">Education And Learning</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark fw-bold" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-black fw-bold" href="brand.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Brand
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="lego.html">LEGO</a></li>
+             <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="mettle.html">Mettle</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Barbie</a></li>
+             <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">VTech</a></li>
+          </ul>
+        </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle text-dark fw-bold"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+               Shop By Age
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="0-1 year toys.html">0-1 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="1-3 year toys.html">1-3 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="3-6 year toys.html">3-6 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="6-12 year toys.html">6-12 Year</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="Big Kids(12+Age).html">Big Kids(12+Age)</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <img
+            src="e-commerce/assets/image/user.png"
+            alt="User Icon"
+            height="30"
+            width="auto"
+          />
+          &nbsp;&nbsp;&nbsp;
+          <img
+            src="e-commerce/assets/image/shopping-cart.png"
+            alt="Cart Icon"
+            height="30"
+            width="auto"
+            
+          />
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+<!-- Hero Section Start-->
+<section class="hero text-center">
+  <div class="container">
+    <h1 class="fw-bold display-4" data-aos="fade-up" data-aos-duration="1500">Welcome to Barbie World 💖</h1>
+    <p class="lead" data-aos="fade-up" data-aos-duration="1800" data-aos-delay="200">Dream Big • Shine Bright • Be Anything ✨</p>
+  </div>
+</section>
+ <!-- Hero Section End-->
+<!-- About Section Start-->
+<section class="py-5">
+  <div class="container">
+    <div class="about-section text-center" data-aos="zoom-in" data-aos-duration="1200">
+      <h2 class="fw-bold mb-4">About Barbie 🌸</h2>
+      <p>
+        Barbie ek iconic fashion doll brand hai jo creativity, confidence aur imagination ko inspire karta hai.
+        Different careers, fashion styles aur dream themes ke sath Barbie har age ke liye perfect choice hai.
+      </p>
+    </div>
+  </div>
+</section>
+ <!-- About Section End-->
+<!-- Products Section Start-->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5" data-aos="fade-right" data-aos-duration="1200">Popular Barbie Collection 💕</h2>
+
+    <div class="row g-4">
+
+      <!-- Product Card 1 -->
+      <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card7.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Fashion Doll 👗</h5>
+            <p class="price">$24.99</p>
+            <p>Stylish outfits aur trendy looks ke sath.</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+           <!-- Product Card 1 -->
+               <!-- Product Card 2 -->
+      <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">  
+          <img src="e-commerce/assets/image/product/barbie card8.jpg" class="card-img-top"  alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Dream House 🏠</h5>
+            <p class="price">$129.99</p>
+            <p>Luxury house with amazing accessories.</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+          <!-- Product Card 2 -->
+          <!-- Product Card 3 -->
+      <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card6.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+         <!-- Product Card 3 -->
+          <!-- Product Card 4 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card3.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+           <!-- Product Card 4 -->
+            <!-- Product Card 5 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card2.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+     <!-- Product Card 5 -->
+      <!-- Product Card 6 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card9.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+       <!-- Product Card 6 -->
+        <!-- Product Card 7 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card10.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+       <!-- Product Card 7 -->
+        <!-- Product Card 8 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card11.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+     <!-- Product Card 8 -->
+      <!-- Product Card 9 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card12.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+          <!-- Product Card 9 -->
+           <!-- Product Card 10 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card13.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+         <!-- Product Card 10 -->
+          <!-- Product Card 11 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card14.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+        <!-- Product Card 11 -->
+         <!-- Product Card 12 -->
+       <div class="col-md-4" data-aos="flip-left" data-aos-duration="1200" data-aos-delay="400">
+        <div class="card brand-card text-center">
+          <img src="e-commerce/assets/image/product/barbie card15.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Barbie Career Series 👩‍⚕️</h5>
+            <p class="price">$34.99</p>
+            <p>Doctor, Pilot, Chef aur bohat kuch!</p>
+            <a href="#" class="btn btn-barbie">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+       <!-- Product Card 12-->
+    </div>
+  </div>
+</section>
+       <!-- Products Section End-->
+ <!-- Footer Start  -->
+<footer class="footer pt-5 pb-3 mt-5" data-aos="fade-up">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Logo / About -->
+      <div class="col-md-4 mb-4">
+        <h4 class="text-danger fw-bold">Toyo Toys 💖</h4>
+        <p class="text-muted">
+          Bringing smiles to little faces 😊 <br>
+          Safe, fun & educational toys for every age.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-danger fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Home</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">About</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Shop</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-danger fw-bold">Subscribe 💌</h5>
+        <p class="text-muted">Get updates about new arrivals!</p>
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Enter your email">
+          <button class="btn btn-barbie">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-primary">
+
+    <div class="text-center">
+      <p class="mb-0 text-dark">
+        © 2026 Toyo Toys | Designed with 💗 in Pakistan
+      </p>
+    </div>
+
+  </div>
+</footer>
+     <!-- Footer End  -->
+
+<!-- Bootstrap link JS -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+       <!-- AOS Animation JS -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+  AOS.init();
+</script>
+
+</body>
+</html>

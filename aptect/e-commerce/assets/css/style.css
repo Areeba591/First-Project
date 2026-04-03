@@ -1,0 +1,121 @@
+ /* Top Header Start  */
+ .search-box {
+  position: relative;
+  width: 300px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 45px 10px 20px;
+  border-radius: 30px;
+  border: 2px solid #ffc0cb;
+  outline: pink; 
+  background-color:white;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: #ff4da6;
+  box-shadow: 0 0 8px rgba(255, 77, 166, 0.3);
+}
+
+.search-box i {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);  
+  color: #ff69b4;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box i:hover {
+  color: #ff1493;
+  transform: translateY(-50%) scale(1.1);
+}
+.link{
+  display: flex;
+   margin-right:20px ;
+   gap: 20px;
+}
+.link a{
+    text-decoration: none;
+  color: rgb(253, 12, 161);
+  font-size: 16px;
+  transition: 0.3s ease;
+  display: inline-block;
+        /* scroll-behavior: smooth; */
+}
+
+.link a:hover {
+  transform: translateY(-5px);
+  color: black;
+}
+      /* Top Header End */
+.nav-item{
+  color: black;
+}
+.card img{
+  border-radius: 20px;
+}
+.product-name {
+  color:  rgb(255, 19, 164);
+  transition: 0.3s;
+}
+
+.product-name:hover {
+  color: black;   
+}
+.button{
+    width: 220px;
+  background-color: rgb(248, 147, 164);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.button:hover{
+  background-color: black;
+}
+.product-name1 {
+  color: rgb(88, 204, 250);
+  transition: 0.3s;
+}
+
+.product-name1:hover {
+  color: black;   
+}
+.button1{
+    width: 220px;
+  background-color:rgb(88, 204, 250);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.button1:hover{
+  background-color: black;
+}
+      #whatsapp {
+        height: 50px;
+        width: auto;
+        position: fixed;
+        right: 15px;
+        bottom: 20px;
+        z-index: 9999;
+      }
+      .image-box{
+    overflow: hidden;
+}
+.image-box img{
+    transition:  0.3s ease;
+}
+.image-box:hover img{
+    transform: scale(1.1);
+}

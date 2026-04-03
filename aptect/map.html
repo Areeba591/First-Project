@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Map Link Css  -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+</head>
+<body>
+     <!-- Map Link Js  -->
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+
+    <!-- Map Section Start -->
+       <h1>Leaflet Map</h1>
+       <a href="mailto:toyo toys@gamil.com">toyo toys@gamil.com</a>
+       <br><br>
+       <div id="map" style="height: 300px;"></div>
+       <script>
+        navigator.geolocation.getCurrentPosition(function(position){
+        console.log("longitude:"+position.coords.longitude);
+        console.log("latitude:"+position.coords.latitude)
+
+        var latitude=position.coords.latitude;
+        var longitude=position.coords.longitude;
+
+        var map = L.map('map').setView([latitude, longitude], 13);
+
+            L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+
+            L.marker([latitude, longitude]).addTo(map)
+                .bindPopup('Your Current Location')
+                .openPopup();
+
+        })
+       </script>
+    <!-- Map Section End -->
+</body>
+</html>
